@@ -1,0 +1,4 @@
+| "Antek Piechnik":http://github.com/antekpiechnik | Sequel Job adapter |
+| "Robert Beekman":http://github.com/matsimitsu | Rails 3 generator |
+
+Thanks a lot, guys! :D
