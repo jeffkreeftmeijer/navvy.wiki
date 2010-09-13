@@ -24,3 +24,6 @@ h2. future
 | _What?_                                           | _Status_                                                                                        |
 | Navvy::Monitor                                    | in progress -> "navvy/monitor":http://github.com/jeffkreeftmeijer/navvy/tree/monitor            |
 | Recurring jobs                                    | TODO                                                                                            |
+| Navvy::Log cleanup                                | TODO                                                                                            |
+| Sequel Migrations                                 | TODO                                                                                            |
+| Navvy::Woker.daemonize cleanup                    | TODO                                                                                            |
