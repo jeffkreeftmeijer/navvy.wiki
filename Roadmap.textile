@@ -22,9 +22,7 @@ h2. 0.2.1 -> "released":http://github.com/jeffkreeftmeijer/navvy/tree/v0.2.1
 h2. future
 
 | _What?_                                           | _Status_                                                                                        |
-| Navvy::Monitor                                    | in progress -> "navvy/monitor":http://github.com/jeffkreeftmeijer/navvy/tree/monitor            |
-| Navvy::Job#cancel                                 | TODO                                                                                            |
-| Recurring jobs                                    | TODO                                                                                            |
+| Navvy::Monitor                                    | on hold -> "navvy/monitor":http://github.com/jeffkreeftmeijer/navvy/tree/monitor                |
 | Navvy::Log cleanup                                | done -> 972080afdcce1d852f450891e4a0ffd9811e3cbd                                                |
 | Rails generator rewite                            | TODO                                                                                            |
 | Navvy::Woker.daemonize cleanup                    | TODO                                                                                            |
