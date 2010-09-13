@@ -1,0 +1,45 @@
+If you want to change some of Navvy's settings, use the Navvy.configure block;
+
+bc. Navvy.configure do |config|
+  config.job_limit =  100
+  config.keep_jobs =  false
+  config.logger =     nil
+  config.quiet =      true
+  config.sleep_time = 5
+end
+
+h2. job_limit
+
+The @job_limit@ is the amount of jobs that get fetched and ran by the Worker every time it comes by. By default, the Worker will fetch and run 100 in one go every five seconds.
+
+h2. keep_jobs
+
+@keep_jobs@ defines if you want to keep completed jobs in your database. Failed jobs never get deleted. If you set this value to @true@, It'll keep all jobs it ever runs. You can also set a timeframe here. For example; if you want to keep your jobs for 1 day, do this in Rails;
+
+bc. Navvy.configure do |config|
+  config.keep_jobs =  1.day
+end
+
+Not running rails? Fine;
+
+bc. Navvy.configure do |config|
+  config.keep_jobs =  86400
+end
+
+This will make sure your jobs don't get cleaned up for 1 day.
+
+h2. logger
+
+The logger you want to use. Right now Navvy supports the Rails default logger (:rails) and JustLogging (:justlogging) as loggers. If you pass an array, Navvy will send its logs to both;
+
+bc. Navvy.configure do |config|
+  config.logger [:rails, :justlogging]
+end
+
+h2. quiet
+
+If you set this to true, Navvy will not give you any terminal output. If you've defined a logger, it'll still log to that.
+
+h2. sleep_time
+
+The time the Worker sleeps between fetching and running jobs.
