@@ -1,3 +1,9 @@
+h2. 0.2.1
+* Worker Daemon and script/navvy
+* Navvy::Job.delete_all convenience method
+* Refactored the adapters to remove duplication.
+* Several small bugfixes.
+
 h2. 0.2.0
 
 * [[Job options]], like @:run_at@ and @:priority@ in @Navvy::Job.enqueue@
