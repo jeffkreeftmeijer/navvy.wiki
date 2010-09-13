@@ -25,7 +25,7 @@ h2. 0.3.0
 | Navvy::Log cleanup                                | done -> 972080afdcce1d852f450891e4a0ffd9811e3cbd                                                     |
 | Navvy::Woker.daemonize removal                    | done -> 84554d92f136ddf9a4b8b1afd08bd805fcdfc0d5                                                     |
 | Mongoid adapter                                   | done -> a0d88eef61938cd3a98959fd6bc66aad5f9a1d59                                                     |
-| Rails generator rewrite                           | in progress -> "feature/generators":http://github.com/jeffkreeftmeijer/navvy/tree/feature/generators |
+| Rails generator rewrite                           | done -> 23e9d30058f37cf60c8de350965cb4b6b7e80a49                                                     |
 
 h2. future
 
