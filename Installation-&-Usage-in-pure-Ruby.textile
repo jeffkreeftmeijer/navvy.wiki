@@ -6,7 +6,7 @@ bc. gem install navvy
 
 h2. Setting up your database
 
-If you're using ActiveRecord, Sequel or Datamapper you should set up your database for Navvy to use. Simply running any of these will get you up and running on an sqlite database;
+If you're using ActiveRecord, Sequel or Datamapper you should set up your database for Navvy to use. Simply running any of these will get you up and running on a sqlite database;
 
 * "ActiveRecord":http://gist.github.com/286992
 * "Sequel":http://gist.github.com/286990
