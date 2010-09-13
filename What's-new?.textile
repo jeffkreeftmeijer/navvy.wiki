@@ -1,3 +1,9 @@
+h2. 0.2.0
+
+* [[Job options]], like @:run_at@ and @:priority@ in @Navvy::Job.enqueue@
+* [[Retrying failed jobs]]
+* [[Configuration]]
+
 h2. 0.1.2
 
 * Ruby 1.9 compatibility
