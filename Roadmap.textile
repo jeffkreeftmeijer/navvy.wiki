@@ -1,4 +1,4 @@
-h2. 0.1.2
+h2. 0.1.2 -> "released":http://github.com/jeffkreeftmeijer/navvy/tree/v0.1.2
 
 | _What?_                                         | _Status_                                                                              |
 | Full Ruby 1.9 support                           | done -> 763d61e9164f01df5e67901348d8b9f5b972b6f1                                      |
