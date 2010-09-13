@@ -1,4 +1,6 @@
-| "Antek Piechnik":http://github.com/antekpiechnik  | Sequel and DataMapper Job adapters  |
-| "Robert Beekman":http://github.com/matsimitsu     | Rails 3 generator                   |
+| "Antek Piechnik":http://github.com/antekpiechnik  | Sequel and DataMapper Job adapters                        |
+| "Robert Beekman":http://github.com/matsimitsu     | Rails 3 generator                                         |
+| "Richard Livsey":http://github.com/rlivsey        | Ruby 1.9 compatibility problem in the MongoMapper adapter |  
+
 
 Thanks a lot, guys! :D
