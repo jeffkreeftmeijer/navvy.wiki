@@ -1,0 +1,43 @@
+h2. Installing the gem
+
+To install the gem, put this in the @Gemfile@ ;
+
+bc. gem 'navvy'
+
+and run;
+
+bc. bundle install
+
+h2. Requiring Navvy and choosing a database adapter
+
+Now, create an initializer called @config/initializers/navvy.rb@ and include Navvy and the desired  database adapter like this;
+
+bc. require 'navvy'
+require 'navvy/job/active_record'
+
+Navvy also supports Sequel, DataMapper, MongoMapper and Mongoid. If you want to use those, simply require @navvy/job/sequel@, @navvy/job/data_mapper@, @navvy/job/mongo_mapper@ or @navvy/job/mongoid@.
+
+h2. Creating the database table
+
+If you're using ActiveRecord of Sequel, you'll need to create a jobs table in your database. 
+
+use the generator to create the necessary migration;
+
+bc. script/generate navvy --active_record # or --sequel
+
+h2. Getting the Rake tasks
+
+Navvy has some Rake tasks that make it easy to start the worker or clear your jobs. If you want to use them, just append this to your application's @Rakefile@;
+
+bc. begin
+  require 'navvy/tasks'
+rescue LoadError
+  task :navvy do
+    abort "Couldn't find Navvy." << 
+      "Please run `gem install navvy` to use Navvy's tasks."
+  end
+end
+
+h2. Done!
+
+Congratulations. You just installed Navvy into your application. You can hop on over to the [[Getting started]] guide for more information on how to use Navvy.
