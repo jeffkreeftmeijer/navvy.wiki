@@ -3,7 +3,7 @@ If you want to change some of Navvy's settings, use the Navvy.configure block;
 bc. Navvy.configure do |config|
   config.job_limit =  100
   config.keep_jobs =  false
-  config.logger =     nil
+  config.logger =     '~/file.log'
   config.quiet =      true
   config.sleep_time = 5
 end
@@ -30,15 +30,11 @@ This will make sure your jobs don't get cleaned up for 1 day.
 
 h2. logger
 
-The logger you want to use. Right now Navvy supports the Rails default logger (:rails) and JustLogging (:justlogging) as loggers. If you pass an array, Navvy will send its logs to both;
+The logger you want to use. Navvy will log to @STDOUT@ by default, but you can supply your own logger:
 
-bc. Navvy.configure do |config|
-  config.logger [:rails, :justlogging]
+Navvy.configure do |config|
+  config.logger = Logger.new('~/navvy.log')
 end
-
-h2. quiet
-
-If you set this to true, Navvy will not give you any terminal output. If you've defined a logger, it'll still log to that.
 
 h2. sleep_time
 
