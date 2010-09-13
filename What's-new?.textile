@@ -1,3 +1,8 @@
+h2. 0.1.2
+
+* Ruby 1.9 compatibility
+* Navvy::Job DataMapper adapter
+
 h2. 0.1.1
 
 * Fixed the Navvy::Job arguments bug.
