@@ -1,2 +1,3 @@
+* [[Installation & Usage in pure Ruby]]
 * [[Installation on Rails 2.x]]
 * [[Installation on Rails Edge]]
