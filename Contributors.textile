@@ -5,5 +5,7 @@
 | "Michael van Rooijen":http://github.com/meskyanichi | Daemon and script/navvy                         |
 | "Vladimír Bobeš Tužinský":http://github.com/bobes   | Adding forgotten dependencies                   |
 | "Chris Heald":http://github.com/cheald              | Allowing the use of namespaced modules/classes  |
- 
-Thanks a lot, guys! :D                                                                                                                            
+| "Thomas R. Koll":http://github.com/TomK32           | Mongoid Job adapter                             |
+| "Ruben Fonseca":http://github.com/rubenfonseca      | Mongoid Job adapter                             |
+
+Thanks a lot, guys! :D
