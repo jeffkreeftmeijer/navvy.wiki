@@ -1,5 +1,3 @@
-c0b96383b750bfa4e125da4d8eaa4d497ed790c2
-
 h2. 0.1.2 -> "released":http://github.com/jeffkreeftmeijer/navvy/tree/v0.1.2
 
 | _What?_                                         | _Status_                                                                                  |
