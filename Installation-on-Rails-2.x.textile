@@ -31,7 +31,14 @@ h2. Getting the Rake tasks
 
 Navvy has some Rake tasks that make it easy to start the worker or clear your jobs. If you want to use them, just append this to your application's @Rakefile@;
 
-bc. require 'navvy/tasks'
+bc. begin
+  require 'navvy/tasks'
+rescue LoadError
+  task :navvy do
+    abort "Couldn't find Navvy." << 
+      "Please run `gem install navvy` to use Navvy's tasks."
+  end
+end
 
 h2. Done!
 
