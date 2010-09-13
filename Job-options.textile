@@ -1,0 +1,21 @@
+When enqueueing a job, you can pass some options using the :job_options hash.
+
+h2. Priority
+
+You can set the priority like this;
+
+bc. Navvy::Job.enqueue(Cow, :speak, :job_options => {:priority => 10})
+
+You can put any Integer in the priority field. The highest one will be processed first.
+
+h2. Run at
+
+You can enqueue jobs to run later. If you're using Rails you can do;
+
+bc. Navvy::Job.enqueue(Cow, :speak, :job_options => {:run_at => 1.day.from_now})
+
+If not, just do something like this;
+
+bc. Navvy::Job.enqueue(Cow, :speak, :job_options => {:run_at => Time.now + 86400})
+
+Now your job will run tomorrow. :)
