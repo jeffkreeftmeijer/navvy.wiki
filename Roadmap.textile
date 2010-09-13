@@ -20,7 +20,7 @@ h2. 0.2.1 -> "released":http://github.com/jeffkreeftmeijer/navvy/tree/v0.2.1
 | @Navvy::Job.delete_all@ (for @rake navvy:clear@)  | done -> 8a5a61ccc5c59d712e742a0a8c5b317da517e30b                                                     |
 
 
-h2. 0.3.0
+h2. 0.3.0 -> "released":http://github.com/jeffkreeftmeijer/navvy/tree/v0.3.0
 
 | Navvy::Log cleanup                                | done -> 972080afdcce1d852f450891e4a0ffd9811e3cbd                                                     |
 | Navvy::Woker.daemonize removal                    | done -> 84554d92f136ddf9a4b8b1afd08bd805fcdfc0d5                                                     |
