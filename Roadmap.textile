@@ -25,3 +25,4 @@ h2. Future
 | Navvy::Monitor                                    | in progress -> "navvy/monitor":http://github.com/jeffkreeftmeijer/navvy/tree/monitor  |
 | ActiveRecord3 adapter                             | TODO                                                                                  |
 | DataMapper & Sequel migration generators          | TODO                                                                                  |
+| MongoMapper optimizations                         | TODO                                                                                  |
