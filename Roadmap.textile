@@ -6,5 +6,5 @@ h2. 0.2.0
 | Job priorities                                  | done -> e5948b9602ef127e5901d8cbc989360aa320f14c                                                |
 | Automatically retrying to complete failed jobs  | todo                                                                                            |
 | Configuration in a .configure block             | todo                                                                                            |
-| DataMapper adapter                              | in progress -> "navvy/data_mapper":http://github.com/jeffkreeftmeijer/navvy/commits/data_mapper |
+| DataMapper adapter                              | in progress -> "navvy/data_mapper":http://github.com/jeffkreeftmeijer/navvy/tree/data_mapper |
 | Navvy::Monitor                                  | in progress -> "navvy/monitor":http://github.com/jeffkreeftmeijer/navvy/tree/monitor            |
