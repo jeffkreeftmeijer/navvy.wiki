@@ -6,3 +6,5 @@ h2. 0.2.0
 | Job priorities                                  | todo                                              |
 | Automatically retrying to complete failed jobs  | todo                                              |
 | Configuration in a .configure block             | todo                                              |
+| DataMapper adapter                              | todo                                              |
+| Navvy::Monitor                                  | todo                                              |
