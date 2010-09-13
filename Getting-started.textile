@@ -1,0 +1,49 @@
+Great, you installed Navvy. If you haven't, check out the [[Installation]] guide.
+
+h2. Enqueueing jobs
+
+To enqueue a job from your application, do this;
+
+bc. Navvy::Job.enqueue(Object, :method, argument1, argument2, ...)
+
+Let's say we have a class called @Cow@ with a method called @#speak@. We put this class in the @lib@ directory of our project, so Navvy has access to it. It would look something like this;
+
+bc. class Cow
+  def self.speak
+    'Moo!'
+  end
+end
+
+If we want to enqueue the @Cow#speak@ method, we'd just do this;
+
+bc. Navvy::Job.enqueue(Cow, :speak)
+
+You can also pass arguments. Let's say the @Cow@ has another method called @#name@, like this;
+
+bc. class Cow
+  def self.name(name)
+    "#{self.speak}, my name is #{name}."
+  end
+end
+
+If we want to enqueue the @Cow@ telling its name, we'd do that like this;
+
+bc. Navvy::Job.enqueue(Cow, :name, 'Betsy')
+
+The jobs get enqueued in our database table and will stay there until the worker comes by.
+
+h2. The worker
+
+Navvy has a worker to process the jobs you put in the database. If you included the Rake tasks (like explained in the [[Installation]]). You can start the worker by simply running;
+
+bc. rake navvy:work
+
+The worker will check the database for new jobs every 5 seconds. If it finds anything, it'll run it and give feedback in the terminal window. 
+
+Let's stay with the @Cow@ example. If we enqueued the @Cow#speak@ method, the worker will fetch it, run it and output this in green;
+
+bc. * Cow.speak() => Moo!
+
+That way we know that the job didn't fail. If the job failed the output will be colored red and the exception message will be shown so you can go fix it. ;)
+
+If you want to stop the worker just press CTRL + C.
