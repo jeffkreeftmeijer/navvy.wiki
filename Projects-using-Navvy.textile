@@ -1,5 +1,5 @@
 | _Name_                                       | _Open Source?_ | _Description_                                                          |
 | "Harmony":http://get.harmonyapp.com/         | No             | A powerful web-based platform for creating and managing websites.      |
 | "MinuteBase":http://minutebase.com/          | No             | An online application for writing meeting minutes.                     |
-| "JukeMan":http://github.com/jonmagic/jukeman | Yes            | A client & server application that turns an ubuntu box into a jukebox. |   
+| "JukeMan":http://github.com/jonmagic/jukeman | Yes            | A client & server application that turns an ubuntu box into a jukebox. |
 | "photostre.am":http://photostre.am | No | A mongoid/rails3 driven webservice around flickr |
