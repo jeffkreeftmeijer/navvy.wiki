@@ -34,7 +34,7 @@ h2. Creating a job
 Navvy needs a job to process. I've created a Mailer that can deliver lots of messages at once;
 
 bc. class Mailer
-  def self.deliver_lots()
+  def self.send_lots()
     'sent!'
   end
 end
