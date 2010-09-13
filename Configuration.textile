@@ -32,7 +32,7 @@ h2. logger
 
 The logger you want to use. Navvy will log to @STDOUT@ by default, but you can supply your own logger:
 
-Navvy.configure do |config|
+bc. Navvy.configure do |config|
   config.logger = Logger.new('~/navvy.log')
 end
 
