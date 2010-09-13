@@ -7,5 +7,8 @@ h2. 0.2.0
 | Automatically retrying to complete failed jobs  | todo                                                                                  |
 | Configuration in a .configure block             | todo                                                                                  |
 | DataMapper adapter                              | done -> 92fd4948eedd25770696070c6869388b10660e3b                                      |
+
+h2. 0.2.1
+
+| _What?_                                         | _Status_                                                                              |
 | Navvy::Monitor                                  | in progress -> "navvy/monitor":http://github.com/jeffkreeftmeijer/navvy/tree/monitor  |
-                                                                                                                                           
