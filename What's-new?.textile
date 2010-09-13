@@ -1,0 +1,8 @@
+h2. 0.1.1
+
+* Fixed the Navvy::Job arguments bug.
+* Added the generator for Rails 3.
+* Navvy::Log defaults to not logging at all to support non-rails setups.
+* Added Navvy::Job#status.
+* Fixed the ActiveRecord timestamp problem.
+* Several small bugfixes.
