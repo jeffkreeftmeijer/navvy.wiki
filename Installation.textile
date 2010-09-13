@@ -34,4 +34,4 @@ bc. require 'navvy/tasks'
 
 h2. Done!
 
-Congratulations. You just installed Navvy into your application. :)
+Congratulations. You just installed Navvy into your application. You can hop on over to the [[Getting started]] guide for more information on how to use Navvy.
