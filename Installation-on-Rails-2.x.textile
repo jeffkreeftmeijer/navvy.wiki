@@ -21,11 +21,7 @@ h2. Creating the database table
 
 If you're using ActiveRecord of Sequel, you'll need to create a jobs table in your database. Generate the migration like this;
 
-bc. script/generate navvy
-
-And run it;
-
-bc. rake db:migrate
+bc. script/generate navvy --active_record # or -- sequel
 
 h2. Getting the Rake tasks
 
