@@ -1,11 +1,13 @@
-| "Antek Piechnik":http://github.com/antekpiechnik    | Sequel and DataMapper Job adapters              |
-| "Robert Beekman":http://github.com/matsimitsu       | Rails 3 generator                               |
-| "Richard Livsey":http://github.com/rlivsey          | Ruby 1.9 compatibility, bugfixes                |
-| "Andrew Kalek":http://github.com/anlek              | ActiveRecord MySQL bugfix                       |
-| "Michael van Rooijen":http://github.com/meskyanichi | Daemon and script/navvy                         |
-| "Vladimír Bobeš Tužinský":http://github.com/bobes   | Adding forgotten dependencies                   |
-| "Chris Heald":http://github.com/cheald              | Allowing the use of namespaced modules/classes  |
-| "Thomas R. Koll":http://github.com/TomK32           | Mongoid Job adapter                             |
-| "Ruben Fonseca":http://github.com/rubenfonseca      | Mongoid Job adapter                             |
+| "Antek Piechnik":http://github.com/antekpiechnik              | Sequel and DataMapper Job adapters                                                               |
+| "Robert Beekman":http://github.com/matsimitsu                 | Rails 3 generator                                                                                |
+| "Richard Livsey":http://github.com/rlivsey                    | Ruby 1.9 compatibility, bugfixes                                                                 |
+| "Andrew Kalek":http://github.com/anlek                        | ActiveRecord MySQL bugfix                                                                        |
+| "Michael van Rooijen":http://github.com/meskyanichi           | Daemon and script/navvy                                                                          |
+| "Vladimír Bobeš Tužinský":http://github.com/bobes             | Adding forgotten dependencies                                                                    |
+| "Chris Heald":http://github.com/cheald                        | Allowing the use of namespaced modules/classes                                                   |
+| "Thomas R. Koll":http://github.com/TomK32                     | Mongoid Job adapter                                                                              |
+| "Ruben Fonseca":http://github.com/rubenfonseca                | Mongoid Job adapter                                                                              |
+| "Fernando Migliorini Luizão":http://github.com/fernandoluizao | "ActiveRecord column name quotes":http://github.com/jeffkreeftmeijer/navvy/issues/closed#issue/3 |
+| "Adam Daniels":http://github.com/adam12                       | "ActiveRecord column name quotes":http://github.com/jeffkreeftmeijer/navvy/issues/closed#issue/3 |
 
 Thanks a lot, guys! :D
