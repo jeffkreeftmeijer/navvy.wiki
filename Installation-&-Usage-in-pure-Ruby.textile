@@ -1,0 +1,62 @@
+h2. Installing the gem
+
+To install the gem, simply run;
+
+bc. gem install navvy
+
+h2. Setting up your database
+
+If you're using ActiveRecord, Sequel or Datamapper you should set up your database for Navvy to use. Simply running any of these will get you up and running on an sqlite database;
+
+* "ActiveRecord":http://gist.github.com/286992
+* "Sequel":http://gist.github.com/286990
+* "DataMapper":http://gist.github.com/286987
+
+h2. Requiring Navvy
+
+Now, create a file (mine is called @mailer.rb@) and require Navvy;
+
+bc. require 'rubygems'
+require 'navvy'
+
+Choose your job adapter (I'm using MongoMapper in this example) and include it;
+
+bc. require 'navvy/job/mongo_mapper'
+
+h2. Connecting to your database
+
+Connect to your database;
+
+bc. MongoMapper.database = 'my_database'
+
+h2. Creating a job
+
+Navvy needs a job to process. I've created a Mailer that can deliver lots of messages at once;
+
+bc. class Mailer
+  def self.deliver_lots_()
+    'sent!'
+  end
+end
+
+h2. Enqueueing your job
+
+Now, add your job to Navvy's queue (I'm doing this 300 times);
+
+bc. 300.times do
+  Navvy::Job.enqueue(Mailer, :send_lots)
+end
+
+h2. Starting the worker
+
+Now, add this line to get the worker to start at the end of your file;
+
+bc. Navvy::Worker.start
+
+If you run your little "app", you'll see the worker doing its job;
+
+bc. ruby mailer.rb
+
+h2. Done!
+
+Congratulations. You just got Navvy working. In a real application you'd probably want to keep the worker running while some other Ruby script enqueues jobs but you get the point, right? Also, you can hop on over to the [[Getting started]] guide for more information on how to use Navvy.
