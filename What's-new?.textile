@@ -1,3 +1,7 @@
+h2. 0.2.2
+* Updated dependencies
+* Several small bugfixes.
+
 h2. 0.2.1
 * Worker Daemon and script/navvy
 * Navvy::Job.delete_all convenience method
