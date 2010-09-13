@@ -1,25 +1,28 @@
-h2. 0.2.1
-* Worker Daemon and script/navvy
-* Navvy::Job.delete_all convenience method
-* Refactored the adapters to remove duplication.
-* Several small bugfixes.
+h2. 0.1.2 -> "released":http://github.com/jeffkreeftmeijer/navvy/tree/v0.1.2
 
-h2. 0.2.0
+| _What?_                                           | _Status_                                                                              |
+| Full Ruby 1.9 support                             | done -> 763d61e9164f01df5e67901348d8b9f5b972b6f1                                      |
+| DataMapper adapter                                | done -> 92fd4948eedd25770696070c6869388b10660e3b                                      |
 
-* [[Job options]], like @:run_at@ and @:priority@ in @Navvy::Job.enqueue@
-* [[Retrying failed jobs]]
-* [[Configuration]]
 
-h2. 0.1.2
+h2. 0.2.0 -> "released":http://github.com/jeffkreeftmeijer/navvy/tree/v0.2.0
 
-* Ruby 1.9 compatibility
-* Navvy::Job DataMapper adapter
+| _What?_                                           | _Status_                                                                              |
+| Setting run_at dates in Navvy::Job.enqueue        | done -> cf2b081004cbb306351ebef102a6c57fe65aa28b                                      |
+| Job priorities                                    | done -> e5948b9602ef127e5901d8cbc989360aa320f14c                                      |
+| Automatically retrying to complete failed jobs    | done -> c0b96383b750bfa4e125da4d8eaa4d497ed790c2                                      |
+| Configuration in a .configure block               | done -> 38aa3eef069f72a4cbaf78c57d0d632614b3915c                                      |
 
-h2. 0.1.1
+h2. 0.2.1 -> "released":http://github.com/jeffkreeftmeijer/navvy/tree/v0.2.1
 
-* Fixed the Navvy::Job arguments bug.
-* Added the generator for Rails 3.
-* Navvy::Log defaults to not logging at all to support non-rails setups.
-* Added Navvy::Job#status.
-* Fixed the ActiveRecord timestamp problem.
-* Several small bugfixes.
+| _What?_                                           | _Status_                                                                              |
+| Daemon                                            | done -> d254bebfca83088cf2b3c4223de89e2b850ea1bc                                      |
+| @Navvy::Job.delete_all@ (for @rake navvy:clear@)  | done -> 8a5a61ccc5c59d712e742a0a8c5b317da517e30b                                      |
+
+h2. Future
+
+| _What?_                                           | _Status_                                                                              |
+| Navvy::Monitor                                    | in progress -> "navvy/monitor":http://github.com/jeffkreeftmeijer/navvy/tree/monitor  |
+| ActiveRecord3 adapter                             | TODO                                                                                  |
+| DataMapper & Sequel migration generators          | TODO                                                                                  |
+| MongoMapper optimizations                         | TODO                                                                                  |
