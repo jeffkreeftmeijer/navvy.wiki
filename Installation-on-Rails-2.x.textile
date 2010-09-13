@@ -15,7 +15,7 @@ Now, create an initializer called @config/initializers/navvy.rb@ and include Nav
 bc. require 'navvy'
 require 'navvy/job/active_record'
 
-Navvy also supports MongoMapper and Sequel. If you want to use those, require @navvy/job/mongo_mapper@ or @navvy/job/sequel@
+Navvy also supports Sequel, DataMapper, MongoMapper and Mongoid. If you want to use those, simply require @navvy/job/sequel@, @navvy/job/data_mapper@, @navvy/job/mongo_mapper@ or @navvy/job/mongoid@.
 
 h2. Creating the database table
 
