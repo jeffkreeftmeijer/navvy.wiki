@@ -1,12 +1,17 @@
-h2. 0.2.0
+h2. 0.1.2
 
 | _What?_                                         | _Status_                                                                              |
 | Full Ruby 1.9 support                           | done -> 763d61e9164f01df5e67901348d8b9f5b972b6f1                                      |
+| DataMapper adapter                              | done -> 92fd4948eedd25770696070c6869388b10660e3b                                      |
+
+
+h2. 0.2.0
+
+| _What?_                                         | _Status_                                                                              |
 | Setting run_at dates in Navvy::Job.enqueue      | done -> cf2b081004cbb306351ebef102a6c57fe65aa28b                                      |
 | Job priorities                                  | done -> e5948b9602ef127e5901d8cbc989360aa320f14c                                      |
 | Automatically retrying to complete failed jobs  | todo                                                                                  |
 | Configuration in a .configure block             | todo                                                                                  |
-| DataMapper adapter                              | done -> 92fd4948eedd25770696070c6869388b10660e3b                                      |
 
 h2. 0.2.1
 
