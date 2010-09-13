@@ -1,3 +1,12 @@
+h2. 0.3.0
+* Mongoid adapter
+* @Navvy::Logger@ rewrite
+* Removed the Daemon script and @Navvy::Worker.daemonize@ method
+* Generator rewrite and generating Sequel migrations
+* No more Jeweler, the @.gemspec@ should be updated manually
+* Using a Bundler @Gemfile@ for contributors
+* Major cleanups in code and specs
+
 h2. 0.2.5
 * renamed @db/migrate/create_navvy_table.rb@ to @db/migrate/create_jobs.rb@ to fix name conflicts
 
