@@ -6,7 +6,7 @@ To enqueue a job from your application, do this;
 
 bc. Navvy::Job.enqueue(Object, :method, argument1, argument2, ...)
 
-Let's say we have a class called @Cow@ with a method called @#speak@. We put this class in the @lib@ directory of our project, so Navvy has access to it. It would look something like this;
+Let's say we have a class called @Cow@ with a method called @#speak@.
 
 bc. class Cow
   def self.speak
@@ -34,9 +34,13 @@ The jobs get enqueued in our database table and will stay there until the worker
 
 h2. The worker
 
-Navvy has a worker to process the jobs you put in the database. If you included the Rake tasks (like explained in the [[Installation]]). You can start the worker by simply running;
+Navvy has a worker to process the jobs you put in the database. If you're using Rails and have included the Rake tasks (like explained in "[[Installation on Rails 2.x]]"). You can start the worker by simply running;
 
 bc. rake navvy:work
+
+Otherwise, you'll have to start the worker in Ruby;
+
+bc. Navvy::Worker.start
 
 The worker will check the database for new jobs every 5 seconds. If it finds anything, it'll run it and give feedback in the terminal window. 
 
