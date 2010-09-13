@@ -1,3 +1,4 @@
+
 h2. 0.1.2 -> "released":http://github.com/jeffkreeftmeijer/navvy/tree/v0.1.2
 
 | _What?_                                           | _Status_                                                                                        |
@@ -25,6 +26,6 @@ h2. future
 | Navvy::Monitor                                    | in progress -> "navvy/monitor":http://github.com/jeffkreeftmeijer/navvy/tree/monitor            |
 | Navvy::Job#cancel                                 | TODO                                                                                            |
 | Recurring jobs                                    | TODO                                                                                            |
-| Navvy::Log cleanup                                | TODO                                                                                            |
+| Navvy::Log cleanup                                | in progress -> "feature/logger":http://github.com/jeffkreeftmeijer/navvy/commits/feature/logger |
 | Sequel Migrations                                 | TODO                                                                                            |
 | Navvy::Woker.daemonize cleanup                    | TODO                                                                                            |
