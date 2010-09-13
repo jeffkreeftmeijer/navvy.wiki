@@ -16,7 +16,7 @@ h2. 0.2.0 -> "released":http://github.com/jeffkreeftmeijer/navvy/tree/v0.2.0
 h2. 0.2.1                                                                                                                                   
 
 | _What?_                                           | _Status_                                                                              |
-| Daemon                                            | in progress -> "navvy/daemon":http://github.com/jeffkreeftmeijer/navvy/commits/daemon |
+| Daemon                                            | in progress -> "navvy/daemon":http://github.com/jeffkreeftmeijer/navvy/tree/daemon    |
 | ActiveRecord3 adapter                             | TODO                                                                                  |
 | DataMapper & Sequel migration generators          | TODO                                                                                  |
 | @Navvy::Job.delete_all@ (for @rake navvy:clear@)  | done -> 8a5a61ccc5c59d712e742a0a8c5b317da517e30b                                      |
