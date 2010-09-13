@@ -8,11 +8,12 @@ and run;
 
 bc. rake gems:install
 
-h2. Choosing a database adapter
+h2. Requiring Navvy and choosing a database adapter
 
-Now, create an initializer called @config/initializers/navvy.rb@ and include the database adapter like this;
+Now, create an initializer called @config/initializers/navvy.rb@ and include Navvy and the desired  database adapter like this;
 
-bc. require 'navvy/job/active_record'
+bc. require 'navvy'
+require 'navvy/job/active_record'
 
 Navvy also supports MongoMapper and Sequel. If you want to use those, require @navvy/job/mongo_mapper@ or @navvy/job/sequel@
 
