@@ -19,7 +19,7 @@ Navvy also supports Sequel, DataMapper, MongoMapper and Mongoid. If you want to 
 
 h2. Creating the database table
 
-If you're using ActiveRecord of Sequel, you'll need to create a jobs table in your database. 
+If you're using ActiveRecord or Sequel, you'll need to create a jobs table in your database. 
 
 use the generator to create the necessary migration;
 
