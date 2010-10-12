@@ -23,7 +23,7 @@ If you're using ActiveRecord or Sequel, you'll need to create a jobs table in yo
 
 use the generator to create the necessary migration;
 
-bc. script/generate navvy --active_record # or --sequel
+bc. script/rails generate navvy --active_record # or --sequel
 
 h2. Getting the Rake tasks
 
