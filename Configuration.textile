@@ -6,6 +6,7 @@ bc. Navvy.configure do |config|
   config.logger =     '~/file.log'
   config.quiet =      true
   config.sleep_time = 5
+  config.max_attempts = 25
 end
 
 h2. job_limit
@@ -39,3 +40,7 @@ end
 h2. sleep_time
 
 The time the Worker sleeps between fetching and running jobs.
+
+h2. max_attempts
+
+The number of times a job will be retried if it fails. Defaults to 25.
